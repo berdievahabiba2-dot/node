@@ -1,0 +1,9 @@
+{
+  "name": "node-practice",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --env-file=.env index.js",
+    "start": "node --env-file=.env index.js "
+  }
+}
